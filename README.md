@@ -1,2 +1,2 @@
 # kami-hub
-Kami-hub scripts
+Kami-hub scripts please do not steal I js work hard 
